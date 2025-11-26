@@ -596,7 +596,7 @@ def run_flask():
 
 async def MaiiiinE():
     global loop, key, iv, region
-    Uid , Pw = '',''
+    Uid , Pw = '3000956303','232DF26B8E31F6498759597708080A5BB59276AD0E128E0929937671CE4F17BE'
     
 
     open_id , access_token = await GeNeRaTeAccEss(Uid , Pw)
